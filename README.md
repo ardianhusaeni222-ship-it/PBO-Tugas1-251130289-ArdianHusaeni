@@ -1,11 +1,16 @@
-# TUGAS OOP PHP
+# PBO - Tugas 1 - Implementasi OOP PHP
 
-Tugas Object Oriented Programming (OOP) menggunakan PHP.
+**NIM:** 251130289
+**Nama:** Ardian Husaeni
 
-## Isi
-- index.php - Class Mahasiswa dengan constructor dan method tampilkanData()
+## Penjelasan File
+- 01_class_object.php : Class Mahasiswa, Object, dan Method perkenalan()
+- 02_constructor_destructor.php : __construct() untuk membuat object dan __destruct() saat object dihapus
+- 03_encapsulation_constant.php : Encapsulation dengan private, getter setter, dan const JURUSAN
+- 04_inheritance.php : Pewarisan, class MahasiswaAktif extends Mahasiswa
 
-## Cara Menjalankan
-Jalankan file index.php di server PHP / XAMPP.
-
-Oleh: Ardian Husaeni
+## Cara Menjalankan via Terminal / CMD
+php 01_class_object.php
+php 02_constructor_destructor.php
+php 03_encapsulation_constant.php
+php 04_inheritance.php
